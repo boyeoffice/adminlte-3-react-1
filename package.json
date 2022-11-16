@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "start": "react-app-rewired start",
-    "build": "react-app-rewired build",
-    "dev": "react-app-rewired test",
+    "start": "node init && react-app-rewired start",
+    "build": "node init && react-app-rewired build",
+    "dev": "node init && react-app-rewired test",
     "eject": "react-scripts eject",
     "format": "prettier-eslint $PWD/'src/**/*.{js,json}' --write",
     "lint": "eslint src/**/*.js"
